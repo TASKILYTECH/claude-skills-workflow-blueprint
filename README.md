@@ -1,6 +1,8 @@
 # Stop Copy-Pasting Prompts: Automate Work With Claude Skills
 Step-by-step documentation and architecture for building Level 1–5 Claude Skills, SKILL.md triggers, Brandprint systems, and multi-skill Orchestrator plugins.
 
+[GET IT NOW](https://taskilytech.com/movie/landing/stop-prompting-automate-any-workflow-with-claude-skills-in-minutes)
+
 Let’s be honest: if you are still hunting down old Google Docs to copy-paste massive prompts into AI every single morning, you are doing way too much manual work. Even worse? Every time you tweak a prompt on the fly, the output drifts—and you end up with flat, robotic AI slop that takes longer to edit than writing from scratch.
 "A skill that never fires is the same as a skill that does not exist."
 In this complete masterclass, we break down Claude Skills from absolute scratch to building a fully autonomous, multi-agent AI department that runs on command—or triggers automatically while you work. 🚀
